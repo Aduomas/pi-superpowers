@@ -1,0 +1,45 @@
+{
+  "name": "pi-pragmatic-superpowers",
+  "version": "0.1.0",
+  "description": "Pragmatic Superpowers-inspired Pi package with coarse subagents, strict review, meaningful testing, and useful PR descriptions.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "agent-skills",
+    "superpowers"
+  ],
+  "files": [
+    "agents/",
+    "extensions/",
+    "profiles/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/pragmatic-subagent.ts"
+    ],
+    "skills": [
+      "./skills"
+    ]
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "check": "tsc --noEmit && vitest run"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "devDependencies": {
+    "@mariozechner/pi-coding-agent": "^0.70.2",
+    "@types/node": "^24.0.0",
+    "typebox": "^1.0.55",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.0"
+  }
+}
